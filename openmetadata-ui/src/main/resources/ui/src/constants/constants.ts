@@ -150,6 +150,7 @@ export const ROUTES = {
   MY_DATA: '/my-data',
   TOUR: '/tour',
   REPORTS: '/reports',
+  DATA_WORKBENCH: '/data-workbench',
   EXPLORE: '/explore',
   EXPLORE_WITH_TAB: `/explore/${PLACEHOLDER_ROUTE_TAB}`,
   WORKFLOWS: '/workflows',
