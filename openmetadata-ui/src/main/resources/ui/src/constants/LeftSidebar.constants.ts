@@ -57,6 +57,13 @@ export const SIDEBAR_LIST: Array<LeftSidebarItem> = [
     dataTestId: `app-bar-item-${SidebarItem.HOME}`,
   },
   {
+    key: ROUTES.DATA_WORKBENCH,
+    title: 'label.data-workbench',
+    redirect_url: ROUTES.DATA_WORKBENCH,
+    icon: MetricIcon,
+    dataTestId: 'app-bar-item-data-workbench',
+  },
+  {
     key: ROUTES.EXPLORE,
     title: 'label.explore',
     redirect_url: ROUTES.EXPLORE,

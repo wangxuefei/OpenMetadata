@@ -1,0 +1,21 @@
+{
+  "name": "DolphinScheduler",
+  "displayName": "DolphinScheduler Test Connection",
+  "description": "This Test Connection validates access to DolphinScheduler project APIs and process definitions.",
+  "steps": [
+    {
+      "name": "GetProjects",
+      "description": "Validate connectivity and permissions by listing DolphinScheduler projects.",
+      "errorMessage": "Failed to fetch projects. Please verify hostPort, apiVersion, credentials (authToken or username/password), and tenant settings.",
+      "shortCircuit": true,
+      "mandatory": true
+    },
+    {
+      "name": "GetProcessDefinitions",
+      "description": "Validate that OpenMetadata can read process definitions from the configured project.",
+      "errorMessage": "Failed to fetch process definitions from DolphinScheduler. Check projectName/projectCode and API permissions.",
+      "shortCircuit": true,
+      "mandatory": false
+    }
+  ]
+}

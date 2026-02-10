@@ -3071,5 +3071,6 @@
     "unexpected-error": "An unexpected error occurred.",
     "unexpected-response": "Unexpected response from server.",
     "update-entity-success": "{{entity}} updated successfully."
-  }
+  },
+  "label.data-workbench": "Data Workbench"
 }

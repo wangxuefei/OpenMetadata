@@ -241,6 +241,10 @@ const AddQueryPage = withSuspenseFallback(
 const IncidentManagerPage = withSuspenseFallback(
   React.lazy(() => import('../../pages/IncidentManager/IncidentManagerPage'))
 );
+const DataWorkbenchPage = withSuspenseFallback(
+  React.lazy(() => import('../../pages/DataWorkbenchPage/DataWorkbenchPage'))
+);
+
 
 const RulesLibraryPage = withSuspenseFallback(
   React.lazy(() => import('../../pages/RulesLibrary/RulesLibraryPage'))
@@ -328,6 +332,7 @@ const AuthenticatedAppRouter: FunctionComponent = () => {
         path={ROUTES.FORBIDDEN}
       />
       <Route element={<MyDataPage />} path={ROUTES.MY_DATA} />
+      <Route element={<DataWorkbenchPage />} path={ROUTES.DATA_WORKBENCH} />
       <Route element={<TourPageComponent />} path={ROUTES.TOUR} />
       <Route
         element={<ExplorePageV1 pageTitle={t('label.explore')} />}

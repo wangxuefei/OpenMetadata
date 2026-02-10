@@ -1,0 +1,98 @@
+{
+  "$id": "https://open-metadata.org/schema/entity/services/connections/pipeline/dolphinSchedulerConnection.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DolphinSchedulerConnection",
+  "description": "DolphinScheduler pipeline service connection configuration.",
+  "type": "object",
+  "javaType": "org.openmetadata.schema.services.connections.pipeline.DolphinSchedulerConnection",
+  "definitions": {
+    "dolphinSchedulerType": {
+      "title": "Service Type",
+      "description": "Service type.",
+      "type": "string",
+      "enum": ["DolphinScheduler"],
+      "default": "DolphinScheduler"
+    }
+  },
+  "properties": {
+    "type": {
+      "title": "Service Type",
+      "description": "Service type.",
+      "$ref": "#/definitions/dolphinSchedulerType",
+      "default": "DolphinScheduler"
+    },
+    "hostPort": {
+      "expose": true,
+      "title": "Host and Port",
+      "description": "DolphinScheduler API endpoint.",
+      "type": "string",
+      "format": "uri"
+    },
+    "apiVersion": {
+      "title": "API Version",
+      "description": "DolphinScheduler API version.",
+      "type": "string",
+      "default": "v2"
+    },
+    "tenant": {
+      "title": "Tenant",
+      "description": "DolphinScheduler tenant used for workflow execution.",
+      "type": "string"
+    },
+    "projectName": {
+      "title": "Project Name",
+      "description": "DolphinScheduler project name where process definitions are managed.",
+      "type": "string"
+    },
+    "projectCode": {
+      "title": "Project Code",
+      "description": "DolphinScheduler project code.",
+      "type": "integer"
+    },
+    "authToken": {
+      "title": "Auth Token",
+      "description": "Personal access token for DolphinScheduler API.",
+      "type": "string",
+      "format": "password"
+    },
+    "username": {
+      "title": "Username",
+      "description": "DolphinScheduler username.",
+      "type": "string"
+    },
+    "password": {
+      "title": "Password",
+      "description": "DolphinScheduler password.",
+      "type": "string",
+      "format": "password"
+    },
+    "timeout": {
+      "title": "Timeout",
+      "description": "API request timeout in seconds.",
+      "type": "integer",
+      "default": 30,
+      "minimum": 1
+    },
+    "verifySSL": {
+      "title": "Verify SSL",
+      "description": "Enable or disable SSL certificate verification.",
+      "type": "boolean",
+      "default": true
+    },
+    "connectionOptions": {
+      "title": "Connection Options",
+      "$ref": "../connectionBasicType.json#/definitions/connectionOptions"
+    },
+    "pipelineFilterPattern": {
+      "description": "Regex exclude pipelines.",
+      "$ref": "../../../../type/filterPattern.json#/definitions/filterPattern",
+      "title": "Default Pipeline Filter Pattern"
+    },
+    "supportsMetadataExtraction": {
+      "title": "Supports Metadata Extraction",
+      "$ref": "../connectionBasicType.json#/definitions/supportsMetadataExtraction"
+    }
+  },
+  "additionalProperties": false,
+  "required": ["hostPort", "type"]
+}
